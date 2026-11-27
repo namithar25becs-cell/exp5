@@ -1,0 +1,1 @@
+To fetch the latest changes from a remote repository and rebase your local branch onto the updated remote branch in Git, follow these steps: 1. Open your terminal or command prompt. 2. Make sure you are in the local branch that you want to rebase. You can switch to the branch using the following command, replacing <branch-name> with your actual branch name: 
